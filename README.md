@@ -24,8 +24,3 @@ pip install -r requirements.txt
 streamlit run Home.py
 \`\`\`
 
-## ☁️ Deploy Free
-1. Push to GitHub
-2. Go to share.streamlit.io
-3. Main file: **Home.py**
-4. Deploy → Share public URL
